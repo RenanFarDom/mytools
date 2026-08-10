@@ -1,5 +1,5 @@
 import MYTOOLS as mat
-N = int(input('Quantas casas você deseja?'))
+N = int(input('Insira um número entre 0 e 100: '))
 
 print(mat.pi_real(N))
 print(mat.e_real(N))

@@ -6,9 +6,13 @@ E_INT = "71828182845904523536028747135266249775724709369995957496696762772407663
 # FUNÇÕES
 
 def pi_real(N):
+    N = max(N,0)
+    N = min(N,100)
     numero = "3," + PI_INT[:N:]
     return numero
 
 def e_real(N):
+    N = max(N,0)
+    N = min(N,100)
     numero = "2," + E_INT[:N:]
     return numero
